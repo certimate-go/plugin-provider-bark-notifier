@@ -1,0 +1,19 @@
+{
+  "plugin.bark.name": "Bark",
+  "plugin.bark.description": "向 Bark 发送推送通知。",
+  "plugin.bark.access.serverUrl": "服务器地址",
+  "plugin.bark.access.deviceKey": "设备密钥",
+  "plugin.bark.notify.group": "通知分组",
+  "plugin.bark.notify.sound": "通知铃声",
+  "plugin.bark.notify.level": "通知级别",
+  "plugin.bark.notify.level.option.passive": "被动",
+  "plugin.bark.notify.level.option.active": "主动",
+  "plugin.bark.notify.level.option.timeSensitive": "时效性",
+  "plugin.bark.notify.level.option.critical": "重要警告",
+  "plugin.bark.notify.badge": "角标数量",
+  "plugin.bark.notify.autoCopy": "自动复制",
+  "plugin.bark.notify.copy": "剪贴板文本",
+  "plugin.bark.notify.icon": "消息图标 URL",
+  "plugin.bark.notify.archive": "保留在通知历史中",
+  "plugin.bark.notify.url": "点击后打开的 URL"
+}
