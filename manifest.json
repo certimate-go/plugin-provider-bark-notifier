@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "bark",
+  "binary": "bark.exe",
+  "capability": "notify",
+  "description": "Send push notifications to Bark.",
+  "display_name_key": "plugin.bark.name",
+  "icon": "icon.png",
+  "protocol_version": 4,
+  "provider_type": "bark",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

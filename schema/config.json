@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "bark",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "group",
+        "valueType": "text",
+        "labelKey": "plugin.bark.notify.group",
+        "default": "Certimate"
+      },
+      {
+        "name": "sound",
+        "valueType": "text",
+        "labelKey": "plugin.bark.notify.sound"
+      },
+      {
+        "name": "level",
+        "valueType": "select",
+        "labelKey": "plugin.bark.notify.level",
+        "options": [
+          {
+            "value": "passive",
+            "labelKey": "plugin.bark.notify.level.option.passive"
+          },
+          {
+            "value": "active",
+            "labelKey": "plugin.bark.notify.level.option.active"
+          },
+          {
+            "value": "timeSensitive",
+            "labelKey": "plugin.bark.notify.level.option.timeSensitive"
+          },
+          {
+            "value": "critical",
+            "labelKey": "plugin.bark.notify.level.option.critical"
+          }
+        ]
+      },
+      {
+        "name": "badge",
+        "valueType": "text",
+        "labelKey": "plugin.bark.notify.badge"
+      },
+      {
+        "name": "autoCopy",
+        "valueType": "switch",
+        "labelKey": "plugin.bark.notify.autoCopy"
+      },
+      {
+        "name": "copy",
+        "valueType": "text",
+        "labelKey": "plugin.bark.notify.copy"
+      },
+      {
+        "name": "icon",
+        "valueType": "text",
+        "labelKey": "plugin.bark.notify.icon"
+      },
+      {
+        "name": "archive",
+        "valueType": "switch",
+        "labelKey": "plugin.bark.notify.archive"
+      },
+      {
+        "name": "url",
+        "valueType": "text",
+        "labelKey": "plugin.bark.notify.url"
+      }
+    ]
+  }
+}

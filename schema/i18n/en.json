@@ -1,0 +1,19 @@
+{
+  "plugin.bark.name": "Bark",
+  "plugin.bark.description": "Send push notifications to Bark.",
+  "plugin.bark.access.serverUrl": "Server URL",
+  "plugin.bark.access.deviceKey": "Device key",
+  "plugin.bark.notify.group": "Notification group",
+  "plugin.bark.notify.sound": "Notification sound",
+  "plugin.bark.notify.level": "Interruption level",
+  "plugin.bark.notify.level.option.passive": "Passive",
+  "plugin.bark.notify.level.option.active": "Active",
+  "plugin.bark.notify.level.option.timeSensitive": "Time Sensitive",
+  "plugin.bark.notify.level.option.critical": "Critical",
+  "plugin.bark.notify.badge": "Badge count",
+  "plugin.bark.notify.autoCopy": "Auto-copy",
+  "plugin.bark.notify.copy": "Clipboard text",
+  "plugin.bark.notify.icon": "Message icon URL",
+  "plugin.bark.notify.archive": "Keep in notification history",
+  "plugin.bark.notify.url": "URL opened on tap"
+}

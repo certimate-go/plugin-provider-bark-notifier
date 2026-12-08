@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "bark",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.bark.access.serverUrl",
+        "default": "https://api.day.app"
+      },
+      {
+        "name": "deviceKey",
+        "valueType": "secret",
+        "labelKey": "plugin.bark.access.deviceKey",
+        "required": true,
+        "secret": true
+      }
+    ]
+  }
+}
