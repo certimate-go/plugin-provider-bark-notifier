@@ -1,0 +1,66 @@
+{
+  "provider_type": "bark",
+  "repository": "certimate-go/plugin-provider-bark-notifier",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "56631fd5f024e1b56eeb2f6c5c2ab0a488761f98",
+  "build_run_id": "48039974044",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5826666,
+      "sha256": "2b61805cf5433ad1eca0e522a9d05f3e4af9d502b1de859ea68c7dfa824c9cec"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5509682,
+      "sha256": "d080210a17bf799c545c495faeb637d0e2880eebab7060e18d7a85b50760e4de"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5795604,
+      "sha256": "9d47a94e96ef541c77681209b54354d4cf93d51a4c235ab5dfa07f55caab257c"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5489936,
+      "sha256": "f2be899d72953552031099da73f5c62ec894879b06e05ab86f7b17f83d961368"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5251654,
+      "sha256": "a4d82898ed567f6bf09dd965c32613c9f28765e47358bafdd354e67db80a1a23"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5603568,
+      "sha256": "367f713b2e18999b3b5c8783e8aa63e4bef0861ebe35c69a5ee80f58822779ca"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5940784,
+      "sha256": "966ce0d8e680ec812e7f99226f1af6f0f3e2f74019d2f52be48eb999ee4e6f96"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5328595,
+      "sha256": "51e23ebb62306084c21a180d23973b4ad100c4b09016450af5d9d9c1c96e2587"
+    }
+  ]
+}
